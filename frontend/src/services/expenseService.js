@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/expenses";
+const API = "https://expense-tracker-backend-7zpj.onrender.com/api/expenses";
 
 export const getExpenses = async () => {
   const res = await axios.get(API);
@@ -8,9 +8,7 @@ export const getExpenses = async () => {
 };
 
 export const addExpense = async (data) => {
-  console.log("Sending:", data);
   const res = await axios.post(API, data);
-  console.log("Response:", res.data);
   return res;
 };
 
